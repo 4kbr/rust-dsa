@@ -1,9 +1,9 @@
 //! # Asymptotic Notation
 //!
 //! ## Technical
-//! - Big-O (O): upper bound, worst-case
-//! - Big-Ω (Ω): lower bound, best-case
-//! - Big-Θ (Θ): tight bound, exact growth (average-case typical)
+//! - Big-O (O): upper bound, worst-case , deskripsi: to describe the performance or complexity of an algorithm
+//! - Big-Ω (Ω): lower bound, best-case , deskripsi: to describe an algorithm's lower bound
+//! - Big-Θ (Θ): tight bound, exact growth (average-case typical) , deskripsi: to describe an asymptotic tight bound on a function
 //!
 //! ## Bahasa Bayi 🍼
 //! - O → paling capek, harus cek semua data
